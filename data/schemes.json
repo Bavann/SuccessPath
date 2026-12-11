@@ -1,0 +1,92 @@
+[
+  {
+    "id": "demo-student-support",
+    "name": "Demo Student Support Grant",
+    "category": "Education",
+    "summary": "Fictional example record used to demonstrate how a student-support opportunity can be described and searched.",
+    "target_group": "Undergraduate students from lower-income households (demo criteria only).",
+    "keywords": [
+      "college",
+      "student",
+      "scholarship",
+      "tuition",
+      "education",
+      "undergraduate",
+      "fees"
+    ],
+    "documents": [
+      "college ID (example)",
+      "income certificate (example)",
+      "marksheet (example)"
+    ],
+    "source_name": "Fictional demonstration record",
+    "source_url": "https://www.india.gov.in/",
+    "status": "DEMO ONLY — NOT A REAL SCHEME",
+    "last_reviewed": "Not applicable",
+    "eligibility_rules": {
+      "min_age": 16,
+      "max_age": 30,
+      "education_levels": [
+        "undergraduate"
+      ],
+      "max_annual_income": 250000,
+      "states": [
+        "Tamil Nadu"
+      ]
+    }
+  },
+  {
+    "id": "demo-skill-training",
+    "name": "Demo Digital Skills Training",
+    "category": "Skill development",
+    "summary": "Fictional example record for a free digital-skills training opportunity, included to test keyword retrieval.",
+    "target_group": "Young people interested in beginner-level digital and technical skills.",
+    "keywords": [
+      "training",
+      "free course",
+      "skills",
+      "python",
+      "computer",
+      "technology",
+      "job"
+    ],
+    "documents": [
+      "basic profile (example)",
+      "education details (example)"
+    ],
+    "source_name": "Fictional demonstration record",
+    "source_url": "https://www.india.gov.in/",
+    "status": "DEMO ONLY — NOT A REAL SCHEME",
+    "last_reviewed": "Not applicable",
+    "eligibility_rules": {
+      "min_age": 16,
+      "max_age": 35
+    }
+  },
+  {
+    "id": "demo-rural-enterprise",
+    "name": "Demo Rural Enterprise Starter",
+    "category": "Entrepreneurship",
+    "summary": "Fictional example record for demonstrating search related to small business and entrepreneurship support.",
+    "target_group": "People exploring a small business idea in a rural area.",
+    "keywords": [
+      "business",
+      "startup",
+      "entrepreneur",
+      "rural",
+      "loan",
+      "enterprise"
+    ],
+    "documents": [
+      "business idea summary (example)",
+      "identity proof (example)"
+    ],
+    "source_name": "Fictional demonstration record",
+    "source_url": "https://www.india.gov.in/",
+    "status": "DEMO ONLY — NOT A REAL SCHEME",
+    "last_reviewed": "Not applicable",
+    "eligibility_rules": {
+      "min_age": 18
+    }
+  }
+]
